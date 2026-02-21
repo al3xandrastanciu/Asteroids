@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joc asteroizi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Joc asteroizi</h1>
+        <div id="player-info">
+            <label for="player-info">Nume jucator:</label>
+            <input type="text" id="player-name" placeholder="Introdu numele tau">
+        </div>
+    </header>
+
+    <main>
+        <section id="game-wrapper">
+            <canvas id="game-canvas" width="1000" height="650"></canvas>
+            <div id="side-panel">
+                <h2>Informatii joc</h2>
+                <p>Vieti: <span id="lives">3</span></p>
+                <p>Scor: <span id="score">0</span></p>
+                <p>Rachete: <span id="rockets-count">0</span></p>
+                <div id="high-scores">
+                    <h3>Top 5 Scoruri</h3>
+                    <ol id="scores-list"></ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="touch-controls">
+            <div class="control-group">
+                <h3>Deplasare</h3>
+                <div class="direction-pad">
+                    <button id="btn-up" class="btn-direction">↑</button>
+                    <div class="middle-row">
+                        <button id="btn-left" class="btn-direction">←</button>
+                        <div class="spacer"></div>
+                        <button id="btn-right" class="btn-direction">→</button>
+                    </div>
+                    <button id="btn-down" class="btn-direction">↓</button>
+                </div>
+            </div>
+            <div class="control-group">
+                <h3>Rotire</h3>
+                <div class="rotation-controls">
+                    <button id="btn-rot-left" class="btn-action">Z </button>
+                    <button id="btn-rot-right" class="btn-action">C </button>
+                </div>
+            </div>
+            <div class="control-group">
+                <h3>Foc</h3>
+                <button id="btn-fire" class="btn-fire">X </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proiect Multimedia- Tema 5 Ateroizi</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
